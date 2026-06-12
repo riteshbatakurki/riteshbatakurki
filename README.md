@@ -104,9 +104,8 @@ class RiteshBatakurki:
 ## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=riteshbatakurki&theme=tokyonight&row=1&column=6" />
+<img src="https://github-profile-trophy.vercel.app/?username=riteshbatakurki&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
-
 ---
 
 ## 🐍 Contribution Snake
@@ -130,7 +129,7 @@ class RiteshBatakurki:
 
 📷 Instagram: [@ritesh_batakurki](https://www.instagram.com/ritesh_batakurki/)
 
-💼 LinkedIn: [ritesh-batakurki](https://www.linkedin.com/in/ritesh-batakurki/)
+💼 LinkedIn: [ritesh-batakurki](https://www.linkedin.com/in/riteshbatakurki/)
 
 🌐 Portfolio: [riteshbatakurki-portfolio.vercel.app](https://riteshbatakurki-portfolio.vercel.app/)
 
