@@ -44,7 +44,6 @@ class RiteshBatakurki:
             "Cybersecurity",
             "Prompt Engineering"
         ]
-
     def goal(self):
         return "Building impactful technology solutions"
 ```
@@ -129,7 +128,7 @@ class RiteshBatakurki:
 
 📷 Instagram: [@ritesh_batakurki](https://www.instagram.com/ritesh_batakurki/)
 
-💼 LinkedIn: [ritesh-batakurki](https://www.linkedin.com/in/riteshbatakurki/)
+💼 LinkedIn: [Ritesh Batakurki](https://www.linkedin.com/in/ritesh-batakurki-183b5a256/)
 
 🌐 Portfolio: [riteshbatakurki-portfolio.vercel.app](https://riteshbatakurki-portfolio.vercel.app/)
 
