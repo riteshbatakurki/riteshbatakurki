@@ -119,8 +119,7 @@ class RiteshBatakurki:
 
 ## 🚀 Featured Projects
 
-* 🌐 Portfolio Website
-* 🔐 Airis Cybersecurity App
+* 🌐 Portfolio Websit
 * 🧮 Smart Calculator
 * 💻 Java & DSA Repository
 * 📱 Flutter Projects
@@ -129,12 +128,10 @@ class RiteshBatakurki:
 
 ## 🌐 Connect With Me
 
-📷 Instagram: @ritesh_batakurki
+📷 Instagram: [@ritesh_batakurki](https://www.instagram.com/ritesh_batakurki/)
 
-💼 LinkedIn
+💼 LinkedIn: [ritesh-batakurki](https://www.linkedin.com/in/ritesh-batakurki/)
 
-🌐 Portfolio: https://riteshbatakurki-portfolio.vercel.app/
-
----
+🌐 Portfolio: [riteshbatakurki-portfolio.vercel.app](https://riteshbatakurki-portfolio.vercel.app/)
 
 ⭐ Exploring technology, building solutions, and creating impactful projects.
