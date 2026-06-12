@@ -1,41 +1,140 @@
 <h1 align="center">Hi 👋, I'm Ritesh Batakurki</h1>
-<h3 align="center">Computer Science Engineer | Web Developer | AI & Cybersecurity Enthusiast</h3>
+
+<h3 align="center">
+Computer Science Engineer • Web Development • Artificial Intelligence • Cybersecurity • Prompt Engineering
+</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com/?lines=Computer+Science+Engineer;Web+Developer;AI+Enthusiast;Cybersecurity+Enthusiast;Prompt+Engineer;Problem+Solver&center=true&width=550&height=50">
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Computer+Science+Engineer;Web+Developer;Artificial+Intelligence;Cybersecurity;Prompt+Engineering;Building+Innovative+Projects" />
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=riteshbatakurki&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+<p align="center">
+
+<a href="https://www.instagram.com/ritesh_batakurki/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://riteshbatakurki-portfolio.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🎓 Computer Science Engineering Student at MVJ College of Engineering
-* 💻 Web Development
-* 🤖 Artificial Intelligence, 🔐 Cybersecurity,⚡ Prompt Engineering
-* 🚀 Building innovative and impactful projects
-* 🌐 Portfolio: https://riteshbatakurki-portfolio.vercel.app/
+```python
+class RiteshBatakurki:
+
+    def __init__(self):
+        self.role = "Computer Science Engineer"
+
+        self.domains = [
+            "Web Development",
+            "Artificial Intelligence",
+            "Cybersecurity",
+            "Prompt Engineering"
+        ]
+
+    def goal(self):
+        return "Building impactful technology solutions"
+```
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ Tech Matrix
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java,c,git,github,vscode,flutter" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java,c,cpp,flutter,firebase,mysql,git,github,vscode" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## 🚀 Core Domains
 
-![](https://github-readme-stats.vercel.app/api?username=riteshbatakurki\&show_icons=true)
+<p align="center">
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=riteshbatakurki)
+<img src="https://img.shields.io/badge/Web_Development-blue?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Artificial_Intelligence-purple?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Cybersecurity-black?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Prompt_Engineering-orange?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Software_Development-green?style=for-the-badge"/>
+
+</p>
 
 ---
 
-## 📫 Connect With Me
+## 📊 GitHub Statistics
 
-* Instagram: @ritesh_batakurki
-* LinkedIn: ritesh_batakurki
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=riteshbatakurki&show_icons=true&theme=tokyonight" />
 
-⭐ Exploring technology, creating solutions, and sharing knowledge.
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riteshbatakurki&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=riteshbatakurki&theme=tokyonight" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=riteshbatakurki\&theme=tokyo-night)](https://github.com/riteshbatakurki)
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=riteshbatakurki&theme=tokyonight&row=1&column=6" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/riteshbatakurki/riteshbatakurki/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+* 🌐 Portfolio Website
+* 🔐 Airis Cybersecurity App
+* 🧮 Smart Calculator
+* 💻 Java & DSA Repository
+* 📱 Flutter Projects
+
+---
+
+## 🌐 Connect With Me
+
+📷 Instagram: @ritesh_batakurki
+
+💼 LinkedIn
+
+🌐 Portfolio: https://riteshbatakurki-portfolio.vercel.app/
+
+---
+
+⭐ Exploring technology, building solutions, and creating impactful projects.
