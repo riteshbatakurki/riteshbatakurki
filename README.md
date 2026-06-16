@@ -18,7 +18,7 @@ Computer Science Engineer • Web Development • Artificial Intelligence • Cy
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/" target="_blank">
+<a href="https://www.linkedin.com/in/ritesh-batakurki-183b5a256/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -105,6 +105,7 @@ class RiteshBatakurki:
 <p align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=riteshbatakurki&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
+
 ---
 
 ## 🐍 Contribution Snake
@@ -117,7 +118,7 @@ class RiteshBatakurki:
 
 ## 🚀 Featured Projects
 
-* 🌐 Portfolio Websit
+* 🌐 Portfolio Website
 * 🧮 Smart Calculator
 * 💻 Java & DSA Repository
 * 📱 Flutter Projects
